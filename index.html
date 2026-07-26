@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Himmel — Sang Pahlawan yang Dikenang</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Lora:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@400;500;600&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+
+  <div class="particles" id="particles" aria-hidden="true"></div>
+
+  <!-- ===== MINIMAL CHROME ===== -->
+  <a href="#top" class="brand-mark">H.</a>
+
+  <button class="index-toggle" id="indexToggle" aria-label="Buka daftar bab" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+
+  <nav class="index-overlay" id="indexOverlay">
+    <a href="#about"><span>I.</span> Tentang</a>
+    <a href="#characters"><span>II.</span> Karakter</a>
+    <a href="#journey"><span>III.</span> Perjalanan</a>
+    <a href="#legacy"><span>IV.</span> Warisan</a>
+    <a href="#quotes"><span>V.</span> Kutipan</a>
+    <a href="#gallery"><span>VI.</span> Galeri</a>
+    <a href="#contact"><span>VII.</span> Kontak</a>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="top">
+    <div class="hero__portrait">
+      <img src="wall21.webp" alt="Himmel dan Frieren di bawah dedaunan senja" />
+      <div class="hero__portrait-fade"></div>
+    </div>
+
+    <div class="hero__content">
+      <p class="eyebrow">Kisah yang Tak Lekang oleh Waktu</p>
+      <h1 class="hero__title">Himmel</h1>
+      <p class="hero__subtitle">Sang Pahlawan yang Dikenang</p>
+      <p class="hero__text">
+        Himmel menumbangkan Raja Iblis, lalu perlahan menghilang ditelan waktu —
+        namun namanya tetap berdiri di alun-alun setiap kota yang pernah ia singgahi,
+        dan di hati seorang penyihir yang baru belajar untuk mengenangnya.
+      </p>
+    </div>
+
+    <div class="hero__scrollcue">
+      <span>Gulir untuk memulai perjalanan</span>
+      <i></i>
+    </div>
+  </section>
+
+  <!-- ===== JOURNEY WRAP (path + chapters) ===== -->
+  <div class="journey-wrap" id="journeyWrap">
+
+    <div class="journey-rail" id="journeyRail">
+      <svg id="pathSvg" class="path-svg" preserveAspectRatio="none">
+        <path id="pathBase" class="path-base"></path>
+        <path id="pathProgress" class="path-progress"></path>
+      </svg>
+      <div id="waypoints" class="waypoints"></div>
+      <div id="traveler" class="traveler">
+        <svg viewBox="0 0 24 24" width="18" height="18">
+          <path d="M12 2 L20 20 L12 16 L4 20 Z" fill="currentColor" />
+        </svg>
+      </div>
+    </div>
+
+    <main class="journey-content">
+
+      <!-- ===== ABOUT ===== -->
+      <section class="chapter" id="about">
+        <span class="chapter__num">I</span>
+        <div class="chapter__media reveal">
+          <img src="himmel2.jpg" alt="Potret Himmel" style="object-position: 62% 12%;">
+        </div>
+        <div class="chapter__text">
+          <p class="eyebrow reveal">Tentang</p>
+          <h2 class="chapter__title reveal">Manusia di Balik<br>Gelar Pahlawan</h2>
+          <p class="reveal">
+            Sebelum dikenal sebagai pahlawan yang menumbangkan Raja Iblis, Himmel hanyalah
+            seorang pemuda dengan senyum yang tak pernah pudar. Ia memimpin bukan dengan
+            perintah, tapi dengan sikap — selalu yang pertama menolong, selalu yang paling
+            sabar mendengarkan, selalu yakin bahwa seorang pahlawan tidak boleh ragu ketika
+            ada yang membutuhkan pertolongan.
+          </p>
+          <p class="reveal">
+            Kepada Frieren, ia tak pernah lelah menunjukkan hal-hal kecil yang membuat
+            hidup manusia berarti — pemandangan, janji, waktu yang singkat namun berharga.
+            Sesuatu yang baru benar-benar dipahami Frieren setelah Himmel tiada.
+          </p>
+          <div class="inline-facts reveal">
+            <span><em>Peran</em> Pemimpin Kelompok Pahlawan</span>
+            <span><em>Ciri Khas</em> Ramah, tenang, tak kenal ragu</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== CHARACTERS ===== -->
+      <section class="chapter chapter--wide" id="characters">
+        <span class="chapter__num">II</span>
+        <p class="eyebrow reveal">Relasi</p>
+        <h2 class="chapter__title reveal">Rekan Seperjalanan</h2>
+        <p class="chapter__lead reveal">Empat orang yang berjalan bersama menumbangkan Raja Iblis — dan satu kehilangan
+          yang mengubah segalanya.</p>
+
+        <div class="cast">
+          <article class="cast__row reveal">
+            <div class="cast__portrait cast__portrait--himmel"><img src="icon_himmel.jpg" alt="Himmel"
+                style="object-position: 62% 10%;"></div>
+            <div class="cast__info">
+              <h3>Himmel</h3>
+              <p class="cast__role">Sang Pahlawan</p>
+              <p>Pemimpin kelompok. Pusat cerita ini — sosok yang menyatukan mereka semua di bawah satu tujuan.</p>
+            </div>
+          </article>
+
+          <article class="cast__row cast__row--reverse reveal">
+            <div class="cast__portrait cast__portrait--frieren"><img src="icon_frieren.jpg" alt="Frieren"
+                style="object-position: 18% 68%;"></div>
+            <div class="cast__info">
+              <h3>Frieren</h3>
+              <p class="cast__role">Penyihir Elf</p>
+              <p>Rekan seperjalanan Himmel. Setelah kepergiannya, ia memulai perjalanan baru untuk benar-benar mengenal
+                manusia.</p>
+            </div>
+          </article>
+
+          <article class="cast__row reveal">
+            <div class="cast__portrait cast__portrait--heiter"><img src="icon_heiter.jpg" alt="Heiter"
+                style="object-position: 40% 40%;"></div>
+            <div class="cast__info">
+              <h3>Heiter</h3>
+              <p class="cast__role">Pendeta</p>
+              <p>Sahabat lama Himmel. Bersama-sama mereka meyakinkan Frieren untuk mempercayai ikatan seorang teman.</p>
+            </div>
+          </article>
+
+          <article class="cast__row cast__row--reverse reveal">
+            <div class="cast__portrait cast__portrait--eisen"><img src="icon_eisen.jpg" alt="Eisen"
+                style="object-position: 75% 55%;"></div>
+            <div class="cast__info">
+              <h3>Eisen</h3>
+              <p class="cast__role">Pandai Besi</p>
+              <p>Prajurit tangguh kelompok. Mengagumi keberanian Himmel menghadapi bahaya tanpa gentar.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- ===== JOURNEY ===== -->
+      <section class="chapter" id="journey">
+        <span class="chapter__num">III</span>
+        <div class="chapter__full">
+          <p class="eyebrow reveal">Perjalanan</p>
+          <h2 class="chapter__title reveal">Jejak yang Ditinggalkan</h2>
+          <p class="chapter__lead reveal">Sepuluh tahun menumbangkan Raja Iblis. Lima puluh tahun lebih menjalani sisa
+            hidup sebagai manusia biasa.</p>
+
+          <ol class="manuscript">
+            <li class="reveal"><span>i.</span> Berkumpulnya Himmel, Frieren, Heiter, dan Eisen untuk memulai perjalanan
+              panjang.</li>
+            <li class="reveal"><span>ii.</span> Kemenangan atas Raja Iblis, setelah bertahun-tahun pertarungan yang
+              panjang.</li>
+            <li class="reveal"><span>iii.</span> Perpisahan di gerbang kota — bagi Frieren, hanya perpisahan sesaat.
+            </li>
+            <li class="reveal"><span>iv.</span> Tahun-tahun Himmel menua sebagai manusia biasa, tanpa benar-benar
+              disadari Frieren.</li>
+            <li class="reveal"><span>v.</span> Kepergiannya menjadi awal perjalanan baru Frieren — menepati janji lama,
+              satu per satu.</li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- ===== LEGACY ===== -->
+      <section class="chapter chapter--dark" id="legacy">
+        <span class="chapter__num chapter__num--light">IV</span>
+        <div class="chapter__full">
+          <p class="eyebrow eyebrow--light reveal">Warisan</p>
+          <h2 class="chapter__title chapter__title--light reveal">Apa yang Ia Tinggalkan</h2>
+          <p class="pull-statement reveal">
+            Bukan kekuatan yang dikenang kota-kota itu — melainkan kehangatan yang ia berikan
+            pada setiap orang yang ia temui.
+          </p>
+          <p class="reveal chapter__note">
+            Namun warisan terbesarnya bukan di atas batu patung — melainkan pada seorang
+            penyihir yang, jauh setelah kepergiannya, akhirnya mulai memahami betapa
+            berharganya waktu singkat bersama orang-orang yang ia sayangi.
+          </p>
+        </div>
+      </section>
+
+      <!-- ===== QUOTES ===== -->
+      <section class="chapter" id="quotes">
+        <span class="chapter__num">V</span>
+        <div class="chapter__full">
+          <p class="eyebrow reveal">Kutipan</p>
+          <h2 class="chapter__title reveal">Kata-Kata yang Membekas</h2>
+
+          <div class="quote-stack">
+            <blockquote class="quote-line reveal">
+              <p>“Kalau bukan seorang pahlawan yang melangkah maju, siapa lagi yang akan melakukannya?”</p>
+              <cite>Himmel</cite>
+            </blockquote>
+            <blockquote class="quote-line quote-line--offset reveal">
+              <p>“Aku hanya ingin kau melihat lebih banyak dunia ini bersamaku, selagi masih sempat.”</p>
+              <cite>Himmel</cite>
+            </blockquote>
+            <blockquote class="quote-line reveal">
+              <p>“Waktu kita singkat. Karena itu, jangan pernah ragu untuk peduli pada seseorang.”</p>
+              <cite>Himmel</cite>
+            </blockquote>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== GALLERY ===== -->
+      <section class="chapter chapter--wide" id="gallery">
+        <span class="chapter__num">VI</span>
+        <p class="eyebrow reveal">Galeri</p>
+        <h2 class="chapter__title reveal">Momen yang Terekam</h2>
+        <p class="chapter__lead reveal">Kumpulan ilustrasi tentang Himmel dan perjalanannya. Galeri ini akan terus
+          bertambah.</p>
+
+        <div class="mosaic">
+          <figure class="mosaic__item mosaic__item--tall reveal">
+            <img src="gall1.webp" alt="Himmel dan Frieren, potret penuh" style="object-position: 55% 25%;">
+            <figcaption>Himmel &amp; Frieren</figcaption>
+          </figure>
+          <figure class="mosaic__item mosaic__item--wide reveal">
+            <img src="gall3.jpg" alt="Detail wajah Himmel" style="object-position: 60% 8%;">
+            <figcaption>Detail — Himmel</figcaption>
+          </figure>
+          <div class="mosaic__item mosaic__item--frame reveal">
+            <span>Sketsa baru<br>segera hadir</span>
+          </div>
+          <div class="mosaic__item mosaic__item--frame reveal">
+            <span>Sketsa baru<br>segera hadir</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== CONTACT ===== -->
+      <section class="chapter" id="contact">
+        <span class="chapter__num">VII</span>
+        <div class="chapter__media reveal chapter__media--small">
+          <img src="con1.jpg" alt="Frieren" style="object-position: 20% 70%;">
+        </div>
+        <div class="chapter__text">
+          <p class="eyebrow reveal">IG : Nanamilines</p>
+          <h2 class="chapter__title reveal">The History Of Hero</h2>
+          <p class="reveal">
+            "Pahlawan sejati bukanlah matahari yang selamanya berada di langit, melainkan fajar yang hanya sebentar
+            muncul, namun cukup untuk mengajarkan dunia bagaimana rasanya terang."
+          </p>
+
+          <form class="contact__form reveal" id="contactForm">
+            <a href="https://www.instagram.com/nanamilines?igsh=MWRzMHk4cmFuaHRjMQ==" target="_blank" rel="noopener noreferrer" class="btn">Kirim
+              Pesan</a>
+            <p class="contact__note" id="contactNote" role="status"></p>
+          </form>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <script src="index.js"></script>
+</body>
+
+</html>
